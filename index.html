@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/c9c47999d2.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        
+<nav>
+    <img src="IMAGES/Metallic Suhba Abirami Logo.png" class="logo">
+
+    <ul id="sidemenu">
+        <li><a href="#header">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+
+        <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+    </ul>
+
+    <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+</nav>
+
+        <div class="header-text">
+            <p>Electronics and Communication Engineering Student</p>
+            <h1>Hello, I am <br><span>Suhba</span> Abirami S</h1>
+        </div>
+    </div>
+</div>
+<!-- ------------------about ------------->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col">
+
+                <h1 class="sub-title">
+                    About <span>Me</span>
+                </h1>
+
+                <p>
+                    I am a passionate Electronics and Communication
+                    Engineering student with a keen interest in technology
+                    and innovation. I enjoy exploring new ideas and applying
+                    my knowledge to solve real-world problems.
+                    My goal is to contribute to the field of electronics
+                    and communication through continuous learning
+                    and practical experience.
+                </p>
+
+                <div class="tab-titles">
+                    <p class="tab-links active-link"onclick="openTab('skills')">Skills</p>
+                    <p class="tab-links"onclick="openTab('education')">Education</p>
+                    <p class="tab-links"onclick="openTab('experience')">Experience</p>
+                </div>
+
+                <div class="tab-contents active-tab"id="skills">
+                    <ul>
+                        <li><span>Programming</span><br>
+                            C, C++, Python, Java
+                        </li>
+
+                        <li><span>Web Development</span><br>
+                            HTML5, CSS3, JavaScript
+                        </li>
+
+                        <li><span>Database Management</span><br>
+                            MySQL
+                        </li>
+
+                        <li><span>Tools</span><br>
+                            VS Code, Git & GitHub
+                        </li>
+
+                        <li><span>Core</span><br>
+                            Arduino
+                        </li>
+                    </ul>
+                </div>
+                <div class="tab-contents"id="education">
+                    <ul>
+                        <li><span>Bachelor of Engineering – Electronics and Communication Engineering (ECE)
+Rajalakshmi Engineering College, Chennai
+2025 – 2029</span><br>- Currently pursuing 2nd year (3rd semester).
+- Building knowledge in Electronic Circuits, Digital Electronics, Microprocessors and Communication Systems.
+- Developing programming and problem-solving skills alongside core ECE subjects.
+                        </li>
+
+                        <li><span>Higher Secondary Education (HSC)]</span><br>
+                            Achyuta Public School, Dindigul
+                            2024-2025
+                        </li>
+
+                        <li><span>Secondary Education (SSLC)</span><br>
+                            SMVM, Dindigul
+                            2022-2023
+                        </li>
+                    </ul>
+                </div>
+                <div class="tab-contents"id="experience">
+                    <ul>
+                        <li><span>Technical Learning & Development
+                            </span><br>- Exploring Embedded Systems and Arduino-based applications.
+- Learning programming languages such as C and Python.
+- Developing web development skills using HTML, CSS and JavaScript.
+- Practising version control and collaboration using Git and GitHub. 
+                        </li>
+
+                        <li><span>Projects & Practical Exposure</span><br>
+                            - Working on Arduino-based electronics projects.
+- Developing a personal portfolio website using HTML and CSS.
+- Gaining hands-on experience with electronic components and circuit concepts.
+                        </li>
+
+                        <li><span>Continuous Learning</span><br>
+                            - Participating in technical workshops and learning programs.
+- Improving technical communication and problem-solving skills.
+- Exploring emerging technologies in Electronics and Communication Engineering.
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+<!--------------------services  -------------------->
+
+<!-- Services Section -->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My<span>Services</span></h1>
+
+
+        <div class="services-list">
+
+            <div>
+                <i class="fa-brands fa-react"></i>
+                <h2>Web Development</h2>
+                <p>
+                    Creating responsive and user-friendly
+                    websites using HTML, CSS and JavaScript.
+                </p>
+                <a href="#">Learn More</a>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-microchip"></i>
+                <h2>Embedded Systems</h2>
+                <p>
+                    Exploring Arduino, microcontrollers
+                    and electronic systems to develop
+                    smart solutions.
+                </p>
+                <a href="#">Learn More</a>
+            </div>
+
+            <div>
+                <i class="fa-brands fa-hashnode"></i>
+                <h2>Programming</h2>
+                <p>
+                    Learning and applying programming
+                    concepts using C, Python and Java.
+                </p>
+                <a href="#">Learn More</a>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!--------------------portfolio------------------->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title"> <span>My</span> Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="IMAGES/WhatsApp Image 2026-12-22 at 13.27.58.jpeg" >
+                <div class="layer">
+                    <h3>Smart IoT Systems</h3>
+                    <p>Exploring innovative IoT solutions using Arduino, sensors and electronic components. 
+                        Building smart systems that collect real-time data and automate everyday tasks.</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="IMAGES/WhatsApp Image 2026-12-22 at 14.07.32.jpeg" >
+                <div class="layer">
+                    <h3>AI-Powered Applications</h3>
+                    <p>Developing intelligent applications using Artificial Intelligence and Machine Learning concepts.
+                         Exploring AI-based solutions to automate tasks, analyse information and solve real-world problems.</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="IMAGES/WhatsApp Image 2026-12-22 at 13.17.59.jpeg" >
+                <div class="layer">
+                    <h3>Embedded System Design</h3>
+                    <p>Exploring microcontrollers, electronic circuits and embedded system applications. 
+                    Interested in designing efficient hardware-based solutions by combining electronics and programming.</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#"class="btn">See more</a>
+    </div>
+</div>
+<!---------------contact----------------->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact <span>Me</span></h1>
+                <p><i class="fa-regular fa-envelope"></i>suhba@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i>0909090</p>
+                <div class="social-icons">
+                    <a href=""><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-twitter-square"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <a href="IMAGES/Suhba_Abirami_Resume.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                
+<form id="contact-form">
+
+    <input type="text"
+           name="Name"
+           placeholder="Your Name"
+           required>
+
+    <input type="email"
+           name="email"
+           placeholder="Your Email"
+           required>
+
+    <textarea name="Message"
+              rows="6"
+              placeholder="Your Message"
+              required></textarea>
+
+    <button type="submit" class="btn btn2">
+        Submit
+    </button>
+
+    <p id="form-status"></p>
+
+</form>
+
+            </div>
+
+        </div>
+    </div>
+    <div class="copyright">
+        <p>© 2026 Suhba Abirami. All Rights Reserved.</p>
+    </div>
+</div>
+<script>
+    var tablinks=document.getElementsByClassName("tab-links");
+    var tabcontents=document.getElementsByClassName("tab-contents");
+    function openTab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+    var sidemenu = document.getElementById("sidemenu");
+
+function openmenu() {
+    sidemenu.style.right = "0";
+}
+
+function closemenu() {
+    sidemenu.style.right = "-200px";
+}
+</script>
+<script>
+
+const scriptURL = 'https://script.google.com/macros/s/AKfycbwvp167mssjAYpgExRXOTe75m3m_ZlU4bqgXZ1D-vMq9MPORMyRcbAuaRGJ9APIz2BB/exec';
+
+const form = document.getElementById('contact-form');
+const msg = document.getElementById('form-status');
+
+form.addEventListener('submit', function(e) {
+
+    e.preventDefault();
+
+    const button = form.querySelector('button[type="submit"]');
+
+    button.disabled = true;
+    button.textContent = 'Submitting...';
+
+    fetch(scriptURL, {
+        method: 'POST',
+        mode: 'no-cors',
+        body: new URLSearchParams(new FormData(form))
+    })
+    .then(() => {
+
+        msg.innerHTML = 'Message sent successfully!';
+
+        form.reset();
+
+        setTimeout(function() {
+            msg.innerHTML = '';
+        }, 5000);
+
+    })
+    .catch(error => {
+        msg.innerHTML = 'Something went wrong. Please try again.';
+        console.error(error);
+    })
+    .finally(() => {
+        button.disabled = false;
+        button.textContent = 'Submit';
+    });
+
+});
+
+</script>
+
+</body>
+</html>
